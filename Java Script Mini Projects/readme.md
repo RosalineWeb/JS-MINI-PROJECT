@@ -1,250 +1,294 @@
-# 🟨 JavaScript Mini Projects
+# 🌈 JavaScript Mini Projects
 
-A collection of vanilla JavaScript projects demonstrating core JS fundamentals without frameworks.
+### ✨ A Colorful Collection of Interactive Vanilla JavaScript Projects
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-Responsive-1572B6?style=flat&logo=css3)
+A collection of **7 practical JavaScript projects** built with HTML5, CSS3, and Vanilla JavaScript.
+Explore essential JavaScript concepts through interactive applications — from simple counters to API-powered applications and Single Page Architecture.
 
-## 📋 Projects Overview
-
-| #   | Project                                 | Key Concepts             | Live Demo                                                                  |
-| --- | --------------------------------------- | ------------------------ | -------------------------------------------------------------------------- |
-| 7   | 🧠 [Quiz App](#-quiz-app)               | SPA, API, Timer, State   | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/07-quiz-app/)        |
-| 6   | 🌤️ [Weather App](#-weather-app)         | API, Async/Await, Themes | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/06-weather-app/)     |
-| 5   | 🎨 [Color Generator](#-color-generator) | Arrays, Clipboard API    | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/05-color-generator/) |
-| 4   | 🪟 [Modal Window](#-modal-window)       | Events, DOM, Keyboard    | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/04-modal-window/)    |
-| 3   | ✅ [Todo List](#-todo-list)             | localStorage, CRUD       | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/03-todo-list/)       |
-| 2   | 💰 [Tip Calculator](#-tip-calculator)   | Forms, Validation        | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/02-tip-calculator/)  |
-| 1   | 🔢 [Counter](#-counter)                 | DOM, Events, State       | [Demo](https://lazytanakas.github.io/JS-Mini-Projects/01-counter/)         |
+\<p align="center">   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-Semantic-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-Responsive-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Responsive-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Projects-7-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Projects-7-8A2BE2?style=for-the-badge)" /> \</p>
 
 ---
 
-## 🧠 Quiz App
+## 🎯 Projects Overview
 
-**The most advanced project** — A single-page trivia application with no frameworks.
+Explore seven small projects, each focusing on different JavaScript concepts and practical skills.
 
-### Features
+|  #  | Project                | Main Concepts            |                                   Live Demo                                   |
+| :-: | :--------------------- | :----------------------- | :---------------------------------------------------------------------------: |
+|  01 | 🔢 **Counter**         | DOM, Events, State       |     [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/01-counter/)     |
+|  02 | 💰 **Tip Calculator**  | Forms, Validation        |  [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/02-tip-calculator/) |
+|  03 | ✅ **Todo List**        | LocalStorage, CRUD       |    [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/03-todo-list/)    |
+|  04 | 🪟 **Modal Window**    | Events, DOM, Keyboard    |   [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/04-modal-window/)  |
+|  05 | 🎨 **Color Generator** | Arrays, Clipboard API    | [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/05-color-generator/) |
+|  06 | 🌤️ **Weather App**    | API, Async/Await, Themes |   [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/06-weather-app/)   |
+|  07 | 🧠 **Quiz App**        | SPA, API, Timer, State   |     [🚀 Demo](https://lazytanakas.github.io/JS-Mini-Projects/07-quiz-app/)    |
 
-- 📚 **Multiple categories** from Open Trivia Database API
-- ⏱️ **30-second timer** per question
-- 📊 **Score tracking** with percentage
-- 📜 **History** of past attempts
-- 🌓 **Dark/Light theme** with persistence
-- 🔀 **Randomized answers** for each question
+---
 
-### Technical Highlights
+## 🧠 01. Quiz App
 
-```javascript
-// SPA architecture with state object
-const state = {
-  questions: [],
-  currentQuestionIndex: 0,
-  score: 0,
-  timerId: null,
-  settings: { amount: 10, category: "", difficulty: "easy" },
-};
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-// Screen switching without page reload
-function showScreen(screenName) {
-  document.querySelectorAll(".screen").forEach((screen) => {
-    screen.classList.remove("active");
-  });
-  document.getElementById(screenName).classList.add("active");
-}
-```
+The most advanced project in this collection — a single-page trivia application built without frameworks.
 
-### Concepts Practiced
+### 🌟 Features
 
-- Single Page Application (SPA) architecture
-- State management without frameworks
-- setInterval / clearInterval for timer
+- 📚 Multiple categories using Open Trivia Database API
+- ⏱️ 30-second timer for each question
+- 📊 Score tracking with percentage results
+- 📜 History of previous attempts
+- 🌓 Dark and Light themes with persistence
+- 🔀 Randomized answers for each question
+
+### 💻 Technical Highlights
+
+- SPA architecture with a centralized state object
+- Screen switching without page reloads
+- Timer management using setInterval and clearInterval
 - API integration with error handling
 - HTML entity decoding
-- localStorage for persistence
+- LocalStorage for persistent data
+
+\</details>
 
 ---
 
-## 🌤️ Weather App
+## 🌤️ 02. Weather App
 
-Real-time weather data with city search and theme switching.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A weather application that displays real-time weather information with city search and theme switching.
 
-- 🌡️ Temperature, wind, humidity, visibility
-- 🔍 Search by city name
-- 📜 History of last 7 searches
-- 🌓 Light/Dark theme toggle
+### 🌟 Features
+
+- 🌡️ Temperature, wind, humidity, and visibility
+- 🔍 Search weather by city name
+- 📜 History of the last 7 searches
+- 🌓 Light and Dark theme toggle
 - 💾 Persistent theme preference
 
-### Technical Highlights
+### 💻 Technical Highlights
 
 - OpenWeatherMap API integration
-- Async/await with try/catch/finally
+- Async/Await with try/catch/finally
 - Dynamic icon switching based on theme
-- Loading states during API calls
+- Loading states during API requests
+
+\</details>
 
 ---
 
-## 🎨 Color Generator
+## 🎨 03. Color Generator
 
-Random color palette generator with copy functionality.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A simple and interactive random color generator with clipboard functionality.
+
+### 🌟 Features
 
 - 🎲 Generate random HEX colors
-- 📋 Click to copy to clipboard
+- 📋 Copy colors to clipboard
 - 📜 Color history tracking
-- 🖼️ Visual color preview
+- 🖼️ Visual color previews
 
-### Concepts Practiced
+### 💻 Technical Highlights
 
 - Random number generation
 - Clipboard API
 - Template literals
 - Array manipulation
 
+\</details>
+
 ---
 
-## 🪟 Modal Window
+## 🪟 04. Modal Window
 
-Reusable modal component pattern.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A reusable modal component demonstrating common interactive UI patterns.
+
+### 🌟 Features
 
 - 🖱️ Click outside to close
-- ⌨️ ESC key to close
-- 🎨 Smooth animations
-- 🔒 Prevents background scroll
+- ⌨️ Press ESC to close
+- 🎨 Smooth CSS animations
+- 🔒 Prevent background scrolling
 
-### Concepts Practiced
+### 💻 Technical Highlights
 
 - Event delegation
 - Event bubbling prevention
 - Keyboard event handling
 - CSS transitions
 
+\</details>
+
 ---
 
-## ✅ Todo List
+## ✅ 05. Todo List
 
-Classic todo application with persistence.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A classic task management application with local data persistence.
+
+### 🌟 Features
 
 - ➕ Add new tasks
-- ✔️ Mark as completed
+- ✔️ Mark tasks as completed
 - 🗑️ Delete tasks
-- 💾 Saves to localStorage
+- 💾 Save tasks using LocalStorage
 
-### Concepts Practiced
+### 💻 Technical Highlights
 
-- localStorage API
-- JSON stringify/parse
+- LocalStorage API
+- JSON.stringify() and JSON.parse()
 - Array methods (push, filter)
 - Dynamic DOM manipulation
 
+\</details>
+
 ---
 
-## 💰 Tip Calculator
+## 💰 06. Tip Calculator
 
-Calculate tips and split bills.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A practical calculator for calculating tips and splitting bills between people.
+
+### 🌟 Features
 
 - 💵 Bill amount input
 - 📊 Tip percentage selection
-- 👥 Split between people
+- 👥 Split bills between multiple people
 - ✅ Input validation
 
-### Concepts Practiced
+### 💻 Technical Highlights
 
 - Form handling
-- parseFloat for decimals
+- parseFloat() for decimal values
 - Input validation
 - classList manipulation
 
+\</details>
+
 ---
 
-## 🔢 Counter
+## 🔢 07. Counter
 
-Simple counter with controls.
+\<details>
+\<summary>\<b>✨ Explore Features & Technical Details\</b>\</summary>
 
-### Features
+A beginner-friendly counter application with simple interactive controls.
 
-- ➕ Increment
-- ➖ Decrement
-- 🔄 Reset
-- 🎨 Color changes based on value
+### 🌟 Features
 
-### Concepts Practiced
+- ➕ Increment the value
+- ➖ Decrement the value
+- 🔄 Reset the counter
+- 🎨 Dynamic color changes based on the value
 
-- addEventListener
+### 💻 Technical Highlights
+
+- addEventListener()
 - DOM manipulation
 - Conditional styling
 - Basic state management
 
+\</details>
+
 ---
 
-## 🛠️ How to Use
+## 🛠️ Getting Started
+
+No frameworks, build tools, or additional dependencies are required.
+
+### 📥 Clone the Repository
 
 ```bash
-# Clone the repository
-git clone https://github.com/LazyTanakaS/JS-Mini-Projects.git
+git clone https://github.com/RosalineWeb/JS-Mini-Projects.git
+```
 
-# Navigate to any project
+### 📂 Navigate to a Project
+
+```bash
 cd JS-Mini-Projects/07-quiz-app
-
-# Open in browser
-open index.html
-# or use Live Server in VS Code
 ```
 
-No build tools required — just open HTML files in browser!
+### 🌐 Run the Application
+
+Open `index.html` in your browser or use the **Live Server** extension in VS Code.
 
 ---
 
-## 📚 Learning Progression
+## 📈 Learning Progression
 
-This repository shows progression from basic to advanced JavaScript:
+These projects demonstrate a gradual learning path from fundamental JavaScript concepts to more advanced application development.
 
-```
-Counter (basics)
+```text
+🔢 Counter
     ↓
-Tip Calculator (forms)
+💰 Tip Calculator
     ↓
-Todo List (localStorage)
+✅ Todo List
     ↓
-Modal Window (events)
+🪟 Modal Window
     ↓
-Color Generator (arrays)
+🎨 Color Generator
     ↓
-Weather App (APIs)
+🌤️ Weather App
     ↓
-Quiz App (SPA architecture)
+🧠 Quiz App
 ```
 
 ---
 
-## 🎯 Skills Demonstrated
+## 💎 Skills Demonstrated
 
-| Skill            | Evidence                    |
-| ---------------- | --------------------------- |
-| DOM Manipulation | All projects                |
-| Event Handling   | Modal, Quiz, all forms      |
-| Async/Await      | Weather, Quiz               |
-| API Integration  | Weather, Quiz               |
-| localStorage     | Todo, Weather, Quiz         |
-| State Management | Quiz (complex state object) |
-| Error Handling   | Weather, Quiz               |
-| CSS Animations   | Modal, Color Generator      |
+| Skill               | Projects               |
+| :------------------ | :--------------------- |
+| 🧩 DOM Manipulation | All Projects           |
+| ⚡ Event Handling    | Modal, Quiz, Forms     |
+| 🔄 Async/Await      | Weather, Quiz          |
+| 🌐 API Integration  | Weather, Quiz          |
+| 💾 LocalStorage     | Todo, Weather, Quiz    |
+| 🧠 State Management | Quiz                   |
+| 🛡️ Error Handling  | Weather, Quiz          |
+| 🎨 CSS Animations   | Modal, Color Generator |
+| 📋 Form Validation  | Tip Calculator         |
 
 ---
 
-## 👤 Author
+## 🚀 Technologies
 
-**Petr Komar**  
-Junior Frontend Developer
+\<p>   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/API-Integration-8A2BE2?style=flat-square](https://img.shields.io/badge/API-Integration-8A2BE2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Responsive-Design-20B2AA?style=flat-square](https://img.shields.io/badge/Responsive-Design-20B2AA?style=flat-square)" /> \</p>
 
-- GitHub: [@LazyTanakaS](https://github.com/LazyTanakaS)
-- Email: <petrokomar16@gmail.com>
+---
+
+## 👩‍💻 About This Project
+
+**Customized and maintained by Rosaline Rastegar**
+
+Web Developer | JavaScript | Frontend Development
+
+- 🌐 Portfolio: [Rosaline Website](https://rosalinewebsite.webflow.io/)
+- 💻 GitHub: [@RosalineWeb](https://github.com/RosalineWeb)
+
+**Original project:** Created by Petro Komar.
+
+- 🔗 Original Repository: [JS-Mini-Projects](https://github.com/LazyTanakaS/JS-Mini-Projects)
+
+---
+
+\<p align="center">
+&#x20; ⭐ \<b>If you find this project useful, consider giving it a star!\</b>
+&#x20; \<br />
+&#x20; \<br />
+&#x20; Made with 💛 and JavaScript
+\</p>
